@@ -44,6 +44,10 @@ LANGUAGE ~Simplified Chinese~
          ~schinese~
          ~DlcMerger/languages/english/setup.tra~
          ~DlcMerger/languages/schinese/setup.tra~
+LANGUAGE ~日本語 (Japanese)~
+         ~japanese~
+         ~DlcMerger/languages/english/setup.tra~
+         ~DlcMerger/languages/japanese/setup.tra~
 
 
 BEGIN @1  // "Siege of Dragonspear" DLC
